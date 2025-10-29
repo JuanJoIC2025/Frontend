@@ -1,6 +1,6 @@
 export const environment = {
   production: true,
-  apiBaseUrl: 'http://127.0.0.1:8000/api',
+  apiBaseUrl: 'https://backendestilodorado.onrender.com/api',
   nominatimUrl: 'https://nominatim.openstreetmap.org',
   nominatimUserAgent: 'EstiloDoradoApp/1.0 (contacto: tu-email@dominio.com)',
   useLaravelProxy: true,
